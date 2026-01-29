@@ -1,0 +1,1061 @@
+/* 全局重置 */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "微软雅黑", "宋体", sans-serif;
+	background-color: #f9f5f0; /* 仿古宣纸底色 */
+}
+
+ul {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+/* 顶部栏+导航栏统一容器宽度 */
+.top-container, .nav-container {
+	max-width: 1200px;
+	width: 100%;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* 顶部栏样式（国风浅调） */
+.top-bar {
+	background-color: #ffffff;
+	padding: 12px 0;
+	border-bottom: 1px solid #e8dcc8; /* 浅木色边框 */
+}
+
+.top-container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+/* Logo：明红（朱红）+ 字间距 */
+.logo h1 {
+	font-size: 22px;
+	color: #c82506; /* 明制朱红 */
+	font-weight: bold;
+	letter-spacing: 2px; /* 古风字间距 */
+	font-family: "宋体", "微软雅黑", sans-serif;
+}
+
+/* 搜索框：新增按钮，调整布局 */
+.search-box {
+	flex: 1;
+	max-width: 500px;
+	display: flex; /* 让输入框和按钮并排 */
+}
+
+.search-box input {
+	flex: 1; /* 输入框占满剩余宽度 */
+	padding: 9px 15px;
+	border: 1px solid #c2b4a5; /* 浅麻色边框 */
+	border-right: none; /* 去掉右侧边框，和按钮无缝衔接 */
+	border-radius: 6px 0 0 6px; /* 左圆角，右直角 */
+	outline: none;
+	font-size: 14px;
+	color: #5a5348; /* 深木色文字 */
+	background-color: #faf6f0; /* 浅宣纸底 */
+	transition: border 0.3s;
+}
+
+.search-box input:focus {
+	border-color: #c82506; /* 聚焦时朱红边框 */
+}
+
+/* 搜索按钮：国风朱红样式 */
+.search-btn {
+	padding: 9px 20px;
+	border: none;
+	border-radius: 0 6px 6px 0; /* 右圆角，左直角 */
+	background-color: #c82506; /* 朱红底色 */
+	color: #ffffff;
+	font-size: 14px;
+	cursor: pointer;
+	transition: background-color 0.3s;
+	font-family: "微软雅黑", "宋体", sans-serif;
+}
+
+.search-btn:hover {
+	background-color: #a81f05; /* hover加深朱红 */
+}
+
+/* 登录注册按钮：暗金+朱红 */
+.user-btn {
+	display: flex;
+	gap: 18px;
+	align-items: center;
+}
+
+.login-btn {
+	color: #8a6d3b; /* 暗金色 */
+	font-size: 14px;
+	transition: color 0.3s;
+}
+
+.login-btn:hover {
+	color: #c82506; /* hover变朱红 */
+}
+
+.register-btn {
+	background-color: #c82506; /* 朱红底色 */
+	color: #ffffff;
+	padding: 8px 16px;
+	border-radius: 6px;
+	font-size: 14px;
+	border: 1px solid #a81f05; /* 深朱红描边 */
+	transition: background-color 0.3s;
+}
+
+.register-btn:hover {
+	background-color: #a81f05; /* hover加深朱红 */
+}
+
+/* 二级导航栏：黛青底色（关键：margin-top设为0，实现0间距） */
+.nav-bar {
+	background-color: #2a3840; /* 明式黛青 */
+	margin-top: 0; /* 核心修改：改为0，消除顶部栏和二级导航栏的间距 */
+}
+
+.nav-list {
+	display: flex;
+	align-items: center;
+	height: 52px;
+	justify-content: space-between; /* 两端对齐 */
+}
+
+/* 导航文字样式 */
+.nav-list li a {
+	color: #f5eedc; /* 米白色 */
+	font-size: 16px;
+	padding: 0 10px;
+	letter-spacing: 1px;
+	position: relative;
+}
+
+/* 选中态：朱红下划线 */
+.nav-list li a.active::after {
+	content: "";
+	position: absolute;
+	bottom: -8px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 25px;
+	height: 2px;
+	background-color: #c82506; /* 朱红 */
+}
+
+/* hover效果：浅金色 */
+.nav-list li a:hover {
+	color: #f0d290; /* 浅金色 */
+}
+
+/* 文字Banner模块样式（与二级导航栏0间距） */
+.banner-section {
+	width: 100%;
+	background: #9A2116;
+	padding: 60px 0;
+	margin-top: 0; /* 确保Banner与二级导航栏也0间距 */
+}
+
+.banner-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+	position: relative;
+}
+
+/* Banner列表（仅显示当前active项） */
+.banner-list {
+	height: 180px;
+	overflow: hidden;
+	text-align: center;
+}
+
+.banner-item {
+	display: none;
+	height: 100%;
+	align-items: center;
+	justify-content: center;
+	animation: fadeIn 0.8s ease;
+}
+
+.banner-item.active {
+	display: flex;
+}
+
+/* Banner文字样式（霸气国风） */
+.banner-item h2 {
+	color: #f5eedc; /* 米白底色 */
+	font-size: 36px;
+	letter-spacing: 4px; /* 字间距拉宽，更霸气 */
+	font-family: "宋体", "微软雅黑", sans-serif;
+	text-shadow: 0 2px 8px rgba(200, 37, 6, 0.4); /* 朱红阴影，强化质感 */
+	position: relative;
+}
+
+/* 文字装饰线（国风对称） */
+.banner-item h2::before,
+.banner-item h2::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	width: 80px;
+	height: 2px;
+	background-color: #c82506; /* 朱红装饰线 */
+}
+
+.banner-item h2::before {
+	left: -100px;
+}
+
+.banner-item h2::after {
+	right: -100px;
+}
+
+/* 切换指示器 */
+.banner-indicator {
+	display: flex;
+	gap: 12px;
+	justify-content: center;
+	margin-top: 20px;
+}
+.indicator-dot {
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background-color: #8a6d3b; /* 暗金底色 */
+	cursor: pointer;
+	transition: all 0.3s;
+}
+.indicator-dot.active {
+	background-color: #c82506; /* 朱红选中态 */
+	transform: scale(1.2); /* 选中放大 */
+}
+.indicator-dot:hover {
+	background-color: #f0d290; /* 浅金hover态 */
+}
+/* 淡入动画 */
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+/* 明朝核心帝王速览模块（适配6张卡片） */
+.emperor-section {
+	width: 100%;
+	padding: 60px 0;
+	background-color: #f9f5f0; /* 宣纸底色，延续国风 */
+}
+.emperor-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* 模块标题样式（不变） */
+.section-title {
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.section-title h3 {
+	font-size: 28px;
+	color: #2a3840; /* 黛青文字 */
+	letter-spacing: 3px;
+	font-family: "宋体", "微软雅黑", sans-serif;
+	position: relative;
+	display: inline-block;
+}
+
+.section-title .title-line {
+	display: block;
+	width: 60px;
+	height: 2px;
+	background-color: #c82506; /* 朱红装饰线 */
+	margin: 10px auto 0;
+}
+
+/* 帝王卡片列表（微调grid布局，适配6张卡片） */
+.emperor-card-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* 缩小最小宽度，适配6列/3列/2列 */
+	gap: 25px; /* 微调间距，更紧凑但不拥挤 */
+}
+
+/* 卡片样式（不变） */
+.emperor-card {
+	background-color: #ffffff;
+	border-radius: 8px;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08); /* 轻微阴影，增加层次感 */
+	overflow: hidden;
+	border: 1px solid #e8dcc8; /* 浅木色边框 */
+	transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.emperor-card:hover {
+	transform: translateY(-5px); /* hover上移，增强交互 */
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 卡片头部（不变） */
+.card-header {
+	background: linear-gradient(135deg, #2a3840 0%, #1a202c 100%); /* 黛青渐变 */
+	padding: 18px 20px;
+	color: #f5eedc; /* 米白文字 */
+}
+
+.card-header h4 {
+	font-size: 20px;
+	letter-spacing: 2px;
+	font-weight: bold;
+}
+
+.card-header .reign {
+	font-size: 14px;
+	color: #f0d290; /* 浅金文字 */
+	margin-top: 5px;
+	display: block;
+}
+
+/* 卡片内容（不变） */
+.card-body {
+	padding: 25px 20px;
+}
+
+.emperor-desc {
+	font-size: 15px;
+	color: #5a5348; /* 深木色文字 */
+	line-height: 1.6;
+	margin-bottom: 15px;
+}
+
+.emperor-motto {
+	font-size: 14px;
+	color: #c82506; /* 朱红名言 */
+	font-style: italic;
+	line-height: 1.5;
+	border-left: 3px solid #c82506; /* 朱红左侧装饰线 */
+	padding-left: 10px;
+}
+/* 图片容器：适配明朝16帝通用尺寸（472px*600px），完整展示 */
+.emperor-img-box {
+	width: 100%;
+	height: 320px; /* 核心调整：高度足够展示472px*600px图片的核心人物部分 */
+	overflow: hidden;
+}
+.emperor-img-box img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain; /* 关键：图片完整显示，不裁剪、不变形 */
+	object-position: center; /* 图片居中 */
+	background-color: #f5f5f5; /* 图片周围浅背景，适配不同比例图片 */
+	transition: transform 0.5s ease;
+}
+.emperor-card:hover .emperor-img-box img {
+	transform: scale(1.02); /* 轻微放大，不遮挡 */
+}
+
+
+/* 帝王图片核心样式（适配536*690px图片） */
+.emperor-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 保持图片比例，裁剪多余部分 */
+    transition: transform 0.5s ease; /* 与文化卡片图片hover效果统一 */
+}
+
+/* 卡片hover时图片轻微放大，增强交互 */
+.emperor-card:hover .emperor-img {
+    transform: scale(1.05);
+}
+
+/* 响应式适配：小屏幕调整图片高度 */
+@media (max-width: 768px) {
+    .emperor-img-box {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .emperor-img-box {
+        height: 150px;
+    }
+}
+/* 明朝标志性历史事件模块 */
+.event-section {
+	width: 100%;
+	padding: 80px 0;
+	background-color: #f9f5f0; /* 宣纸底色，与帝王模块统一 */
+}
+
+.event-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* 模块标题复用样式（无需重复写，沿用之前的.section-title） */
+
+/* 时间轴核心样式 */
+.timeline {
+	position: relative;
+	margin-top: 50px;
+}
+
+/* 时间轴中心线 */
+.timeline-center-line {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 4px;
+	height: 100%;
+	background: linear-gradient(to bottom, #c82506, #2a3840); /* 朱红渐变到黛青，国风配色 */
+	border-radius: 2px;
+}
+
+/* 时间轴项通用样式 */
+.timeline-item {
+	position: relative;
+	margin-bottom: 60px;
+	width: 50%;
+}
+
+/* 左侧事件 */
+.timeline-item.left {
+	left: 0;
+	padding-right: 40px;
+	text-align: right;
+}
+
+/* 右侧事件 */
+.timeline-item.right {
+	left: 50%;
+	padding-left: 40px;
+}
+
+/* 事件卡片样式 */
+.event-card {
+	background-color: #fff;
+	border-radius: 8px;
+	padding: 25px 20px;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+	border: 1px solid #e8dcc8; /* 浅木色边框，统一国风 */
+	transition: transform 0.3s, box-shadow 0.3s;
+	position: relative;
+}
+
+/* 卡片hover效果 */
+.event-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 时间轴圆点（连接中心线） */
+.timeline-item::after {
+	content: "";
+	position: absolute;
+	top: 20px;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	background-color: #c82506; /* 朱红圆点 */
+	border: 4px solid #f9f5f0; /* 宣纸色描边，突出圆点 */
+	z-index: 1;
+}
+
+.timeline-item.left::after {
+	right: -10px; /* 左侧圆点贴中心线 */
+}
+
+.timeline-item.right::after {
+	left: -10px; /* 右侧圆点贴中心线 */
+}
+
+/* 事件时间样式 */
+.event-time {
+	font-size: 14px;
+	color: #8a6d3b; /* 暗金色，统一国风 */
+	font-weight: bold;
+	margin-bottom: 8px;
+}
+
+/* 事件标题 + 链接样式（核心：无下划线+hover交互） */
+.event-title {
+	font-size: 18px;
+	letter-spacing: 1px;
+	margin-bottom: 12px;
+	font-family: "宋体", "微软雅黑", sans-serif;
+}
+/* 事件链接核心样式：无下划线 + 配色统一 */
+.event-link {
+	color: #2a3840; /* 黛青色，与标题原色一致 */
+	text-decoration: none; /* 去除下划线 */
+	transition: color 0.3s; /* 渐变过渡 */
+}
+/* 链接hover效果：变朱红，与整站交互色统一 */
+.event-link:hover {
+	color: #c82506; /* 朱红，呼应Logo/按钮配色 */
+}
+
+/* 事件描述 */
+.event-desc {
+	font-size: 14px;
+	color: #5a5348; /* 深木色 */
+	line-height: 1.6;
+}
+
+/* 响应式适配：小屏幕时间轴改为单列 */
+@media (max-width: 768px) {
+	.timeline-center-line {
+		left: 20px; /* 中心线移到左侧 */
+	}
+	.timeline-item {
+		width: 100%;
+		left: 0 !important; /* 取消左右区分 */
+		padding: 0 0 0 50px !important;
+		text-align: left !important;
+	}
+	.timeline-item::after {
+		left: 10px !important; /* 圆点贴左侧中心线 */
+	}
+}
+/* 明朝文化瑰宝模块 */
+.culture-section {
+	width: 100%;
+	padding: 80px 0;
+	background-color: #f9f5f0; /* 宣纸底色，统一整站风格 */
+}
+
+.culture-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* 文化卡片列表 */
+.culture-card-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* 自适应列数 */
+	gap: 30px;
+	margin-top: 50px;
+}
+
+/* 文化卡片样式 */
+.culture-card {
+	background-color: #fff;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+	border: 1px solid #e8dcc8; /* 浅木色边框 */
+	transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* 卡片hover交互 */
+.culture-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* 卡片图片容器 */
+.card-img {
+	width: 100%;
+	height: 200px; /* 固定图片高度，保证布局统一 */
+	overflow: hidden;
+}
+
+/* 图片自适应 + hover缩放 */
+.card-img img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover; /* 裁剪图片，保证比例 */
+	transition: transform 0.5s ease;
+}
+
+.culture-card:hover .card-img img {
+	transform: scale(1.05); /* 图片轻微放大，增强交互 */
+}
+
+/* 卡片内容区 */
+.card-content {
+	padding: 25px 20px;
+}
+
+/* 卡片标题 + 链接样式 */
+.card-title {
+	font-size: 18px;
+	color: #2a3840; /* 黛青色 */
+	letter-spacing: 1px;
+	margin-bottom: 12px;
+	font-family: "宋体", "微软雅黑", sans-serif;
+}
+
+/* 文化链接样式（无下划线 + hover朱红） */
+.culture-link {
+	color: #2a3840;
+	text-decoration: none;
+	transition: color 0.3s;
+}
+
+.culture-link:hover {
+	color: #c82506; /* 朱红，统一整站交互色 */
+}
+
+/* 卡片描述 */
+.card-desc {
+	font-size: 14px;
+	color: #5a5348; /* 深木色 */
+	line-height: 1.6;
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+	.card-img {
+		height: 180px; /* 小屏幕缩小图片高度 */
+	}
+	.culture-card-list {
+		gap: 20px;
+	}
+}
+/* 明朝名将轮播互动图鉴模块 */
+.general-section {
+	width: 100%;
+	padding: 80px 0;
+	background-color: #f9f5f0;
+}
+
+.general-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+	position: relative;
+}
+
+/* 轮播控制按钮 */
+.carousel-btn-group {
+	position: absolute;
+	top: 180px;
+	left: 0;
+	right: 0;
+	display: flex;
+	justify-content: space-between;
+	pointer-events: none; /* 避免遮挡头像点击 */
+	z-index: 10;
+}
+
+.carousel-btn {
+	pointer-events: auto; /* 恢复按钮点击 */
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background-color: #fff;
+	border: 1px solid #e8dcc8;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	transition: background-color 0.3s, border-color 0.3s;
+}
+
+.carousel-btn:hover {
+	background-color: #faf6f0;
+	border-color: #c82506;
+}
+
+.carousel-btn svg path {
+	transition: stroke 0.3s;
+}
+
+.carousel-btn:hover svg path {
+	stroke: #c82506;
+}
+
+/* 名将头像轮播容器 */
+.general-carousel-wrap {
+	overflow: hidden;
+	width: 100%;
+	margin: 50px 0 30px;
+}
+
+.general-avatar-list {
+	display: flex;
+	gap: 40px;
+	transition: transform 0.5s ease; /* 平滑滚动 */
+	justify-content: flex-start;
+	padding: 0 20px;
+}
+
+/* 头像项样式 - 方形 */
+.avatar-item {
+	flex: 0 0 calc((100% - 160px) / 5); /* 5个一组，固定宽度 */
+	text-align: center;
+	cursor: pointer;
+	transition: transform 0.3s;
+}
+
+.avatar-item:hover {
+	transform: scale(1.08);
+}
+
+.avatar-item.active {
+	position: relative;
+}
+
+.avatar-item.active::after {
+	content: "";
+	position: absolute;
+	bottom: -5px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 60px;
+	height: 3px;
+	background-color: #c82506;
+	border-radius: 2px;
+}
+
+/* 头像核心样式 - 方形 */
+.avatar-item img {
+	width: 120px;
+	height: 120px;
+	object-fit: cover;
+	border: 4px solid #e8dcc8;
+	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+	display: block;
+	margin: 0 auto;
+	padding: 0;
+	background-color: #f9f5f0;
+	border-radius: 0; /* 纯方形 */
+}
+
+.avatar-item p {
+	margin-top: 12px;
+	font-size: 16px;
+	color: #2a3840;
+	letter-spacing: 1px;
+	font-weight: bold;
+}
+
+/* 名将详情展示区 */
+.general-detail-wrap {
+	max-width: 800px;
+	margin: 0 auto;
+	background-color: #fff;
+	border-radius: 8px;
+	border: 1px solid #e8dcc8;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+	overflow: hidden;
+}
+
+.general-detail {
+	display: flex;
+	align-items: center;
+	padding: 30px;
+}
+
+.detail-img {
+	width: 300px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 6px;
+	margin-right: 30px;
+}
+
+.detail-img img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.5s ease;
+}
+
+.general-detail:hover .detail-img img {
+	transform: scale(1.05);
+}
+
+.detail-content h4 {
+	font-size: 22px;
+	color: #2a3840;
+	letter-spacing: 2px;
+	margin-bottom: 15px;
+	font-family: "宋体", "微软雅黑", sans-serif;
+}
+
+.detail-desc {
+	font-size: 15px;
+	color: #5a5348;
+	line-height: 1.7;
+	margin-bottom: 10px;
+}
+
+.detail-achievement {
+	font-size: 14px;
+	color: #c82506;
+	line-height: 1.6;
+}
+
+/* 响应式适配 */
+@media (max-width: 1024px) {
+	.avatar-item {
+		flex: 0 0 calc((100% - 80px) / 3); /* 平板3个一组 */
+	}
+	.general-avatar-list {
+		gap: 20px;
+	}
+	.avatar-item img {
+		width: 100px;
+		height: 100px;
+	}
+}
+
+@media (max-width: 768px) {
+	.carousel-btn-group {
+		top: 160px;
+	}
+	.carousel-btn {
+		width: 36px;
+		height: 36px;
+	}
+	.avatar-item {
+		flex: 0 0 calc((100% - 40px) / 2); /* 手机2个一组 */
+	}
+	.general-detail {
+		flex-direction: column;
+		padding: 20px;
+	}
+	.detail-img {
+		width: 100%;
+		height: 200px;
+		margin-right: 0;
+		margin-bottom: 20px;
+	}
+}
+
+@media (max-width: 480px) {
+	.avatar-item {
+		flex: 0 0 calc(100% - 20px); /* 小屏1个一组 */
+	}
+}
+/* 通用标题样式（复用名将模块，无需重复写） */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.section-title h3 {
+    font-size: 28px;
+    color: #2a3840;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.section-title .title-line {
+    display: inline-block;
+    width: 80px;
+    height: 3px;
+    background-color: #c82506;
+}
+
+/* 通用标题样式 */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.section-title h3 {
+    font-size: 28px;
+    color: #2a3840;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.section-title .title-line {
+    display: inline-block;
+    width: 80px;
+    height: 3px;
+    background-color: #c82506;
+}
+/* 模块2：改革措施样式（替换原文化瑰宝） */
+.reform-section {
+    width: 100%;
+    padding: 60px 0;
+    background-color: #fff;
+    margin: 30px 0;
+}
+.reform-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.reform-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.reform-item {
+    background-color: #f9f5f0;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+.reform-item h4 {
+    font-size: 20px;
+    color: #c82506;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+.reform-item p {
+    font-size: 14px;
+    color: #5a5348;
+    line-height: 1.6;
+}
+/* 响应式适配 */
+@media (max-width: 768px) {
+    .territory-bg {
+        height: 150px;
+    }
+    .reform-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* 版权声明模块样式 */
+.copyright-section {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #2a3840; /* 深色背景，突出版权信息 */
+    margin-top: 50px;
+}
+.copyright-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.copyright-content {
+    text-align: center;
+    color: #fff;
+}
+.copyright-text {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+.copyright-desc {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #e8dcc8; /* 浅米色，与主题配色呼应 */
+    margin-bottom: 8px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.copyright-contact {
+    font-size: 12px;
+    color: #e8dcc8;
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+    .copyright-section {
+        padding: 30px 0;
+    }
+    .copyright-desc {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+}
+/* 通用容器（复用首页规范） */
+.section-container {
+    max-width: 1459px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 通用标题样式（与首页完全一致） */
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.section-title h3 {
+    font-size: 28px;
+    color: #2a3840;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.section-title .title-line {
+    display: inline-block;
+    width: 80px;
+    height: 3px;
+    background-color: #c82506;
+}
+
+/* ===================== 疆域模块左图右文核心样式 ===================== */
+.territory-section {
+    width: 100%;
+    padding: 60px 0;
+    background-color: #f9f5f0;
+    margin: 30px 0;
+}
+/* 左图右文布局容器 */
+.territory-content {
+    display: flex;
+    align-items: center; /* 图文垂直居中对齐 */
+    gap: 30px; /* 图文间距 */
+    width: 100%;
+    max-width: 1459px;
+    margin: 0 auto;
+}
+
+/* 左侧图片容器（适配1459×1080px图片） */
+.territory-img-box {
+    flex: 2; /* 图片占2/3宽度 */
+    max-width: calc(2/3 * 1459px); /* 最大宽度匹配图片比例 */
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.territory-img {
+    width: 100%;
+    height: auto; /* 高度自动，保证完整显示 */
+    object-fit: contain; /* 强制完整显示，无裁剪 */
+    display: block;
+    max-height: 80vh; /* 限制图片最大高度，避免超出屏幕 */
+}
+
+/* 右侧文字信息区 */
+.territory-info {
+    flex: 1; /* 文字占1/3宽度 */
+    max-width: calc(1/3 * 1459px); /* 最大宽度匹配布局 */
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+.territory-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.territory-list li {
+    font-size: 17px;
+    color: #5a5348;
+    line-height: 2.4;
+    padding: 8px 0 8px 20px;
+    border-left: 3px solid #c82506;
+    margin-bottom: 15px;
+}

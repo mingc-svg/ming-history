@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>大明王朝</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<!-- 顶部栏：Logo + 搜索框 + 登录注册 -->
+		<header class="top-bar">
+			<div class="top-container">
+				<div class="logo">
+					<h1>大明王朝</h1>
+				</div>
+				<!-- 新增搜索按钮 -->
+				<div class="search-box">
+					<input type="text" placeholder="搜索明朝相关内容...">
+					<button type="button" class="search-btn">搜索</button>
+				</div>
+				<div class="user-btn">
+					<a href="#" class="login-btn">登录</a>
+					<a href="#" class="register-btn">注册</a>
+				</div>
+			</div>
+		</header>
+        <!-- 二级导航栏：菜单 -->
+		<nav class="nav-bar">
+			<div class="nav-container">
+				<ul class="nav-list">
+					<li><a href="#" class="active">首页</a></li>
+					<li><a href="second.html">王朝概览</a></li>
+					<li><a href="third.html">专题解读</a></li>
+					<li><a href="fourth.html">史料文献</a></li>
+					<li><a href="fifth.html">趣味答题</a></li>
+				</ul>
+			</div>
+		</nav>
+		<!-- Banner模块 -->
+		<section class="banner-section">
+			<div class="banner-container">
+				<div class="banner-list">
+					<div class="banner-item active">
+						<h2>日月山河永在，大明江山不朽</h2>
+					</div>
+					<div class="banner-item">
+						<h2>天子守国门，君王死社稷</h2>
+					</div>
+					<div class="banner-item">
+						<h2>四夷宾服，万方来朝，大明无双</h2>
+					</div>
+					<div class="banner-item">
+						<h2>威加海内，远迈汉唐，大明雄风</h2>
+					</div>
+					<div class="banner-item">
+						<h2>山河一统，日月同辉，大明永昌</h2>
+					</div>
+				</div>
+				<!-- Banner切换指示器 -->
+				<div class="banner-indicator">
+					<span class="indicator-dot active" data-index="0"></span>
+					<span class="indicator-dot" data-index="1"></span>
+					<span class="indicator-dot" data-index="2"></span>
+					<span class="indicator-dot" data-index="3"></span>
+					<span class="indicator-dot" data-index="4"></span>
+				</div>
+			</div>
+		</section>
+	 <!-- 明朝核心帝王速览模块 -->
+	 <section class="emperor-section">
+	     <div class="emperor-container">
+	         <!-- 模块标题 -->
+	         <div class="section-title">
+	             <h3>大明帝王 · 千秋功业</h3>
+	             <span class="title-line"></span>
+	         </div>
+	         <!-- 帝王卡片列表（6张） -->
+	         <div class="emperor-card-list">
+	             <!-- 朱元璋 -->
+	             <div class="emperor-card">
+	                 <div class="card-header">
+	                     <h4>明太祖 · 朱元璋</h4>
+	                     <span class="reign">1368-1398年在位</span>
+	                 </div>
+	                 <!-- 新增皇帝图片容器 -->
+	                 <div class="emperor-img-box">
+	                     <img src="img/朱元璋.webp" alt="明太祖朱元璋" class="emperor-img">
+	                 </div>
+	                 <div class="card-body">
+	                     <p class="emperor-desc">布衣开国，定都应天，推翻蒙元，开创洪武之治，立大明二百七十六年基业。</p>
+	                     <p class="emperor-motto">“驱逐胡虏，恢复中华，立纲陈纪，救济斯民”</p>
+	                 </div>
+	             </div>
+	             <!-- 朱棣 -->
+	             <div class="emperor-card">
+	                 <div class="card-header">
+	                     <h4>明成祖 · 朱棣</h4>
+	                     <span class="reign">1402-1424年在位</span>
+	                 </div>
+	                 <!-- 新增皇帝图片容器 -->
+	                 <div class="emperor-img-box">
+	                     <img src="img/朱棣.webp" alt="明成祖朱棣" class="emperor-img">
+	                 </div>
+	                 <div class="card-body">
+	                     <p class="emperor-desc">迁都北京，五征漠北，派郑和下西洋，修《永乐大典》，开创永乐盛世。</p>
+	                     <p class="emperor-motto">“天子守国门，君王死社稷，大明无和亲，无纳贡”</p>
+	                 </div>
+	             </div>
+	             <!-- 朱高炽 -->
+	             <div class="emperor-card">
+	                 <div class="card-header">
+	                     <h4>明仁宗 · 朱高炽</h4>
+	                     <span class="reign">1424-1425年在位</span>
+	                 </div>
+	                 <!-- 新增皇帝图片容器 -->
+	                 <div class="emperor-img-box">
+	                     <img src="img/朱高炽.webp" alt="明仁宗朱高炽" class="emperor-img">
+	                 </div>
+	                 <div class="card-body">
+	                     <p class="emperor-desc">宽刑省狱，休养生息，平反冤狱，为仁宣之治奠定基础，史称“仁君”。</p>
+	                     <p class="emperor-motto">“朕临御日浅，恩泽未浃于民，不忍多诛”</p>
+	                 </div>
+	             </div>
+	             <!-- 朱瞻基 -->
+	             <div class="emperor-card">
+	                 <div class="card-header">
+	                     <h4>明宣宗 · 朱瞻基</h4>
+	                     <span class="reign">1425-1435年在位</span>
+	                 </div>
+	                 <!-- 新增皇帝图片容器 -->
+	                 <div class="emperor-img-box">
+	                     <img src="img/朱瞻基.webp" alt="明宣宗朱瞻基" class="emperor-img">
+	                 </div>
+	                 <div class="card-body">
+	                     <p class="emperor-desc">励精图治，息兵养民，与仁宗共创“仁宣之治”，大明国力达顶峰。</p>
+	                     <p class="emperor-motto">“民为邦本，本固邦宁，朕当以民之心为心”</p>
+	                 </div>
+	             </div>
+	             <!-- 朱翊钧 -->
+	             <div class="emperor-card">
+	                 <div class="card-header">
+	                     <h4>明神宗 · 朱翊钧</h4>
+	                     <span class="reign">1572-1620年在位</span>
+	                 </div>
+	                 <!-- 新增皇帝图片容器 -->
+	                 <div class="emperor-img-box">
+	                     <img src="img/朱翊钧.webp" alt="明神宗朱翊钧" class="emperor-img">
+	                 </div>
+	                 <div class="card-body">
+	                     <p class="emperor-desc">前期张居正辅政，开创万历中兴；后期怠政，大明由盛转衰。</p>
+	                     <p class="emperor-motto">“天下之事，不难于立法，而难于法之必行”</p>
+	                 </div>
+	             </div>
+	             <!-- 朱由检 -->
+	             <div class="emperor-card">
+	                 <div class="card-header">
+	                     <h4>明思宗 · 朱由检</h4>
+	                     <span class="reign">1627-1644年在位</span>
+	                 </div>
+	                 <!-- 新增皇帝图片容器 -->
+	                 <div class="emperor-img-box">
+	                     <img src="img/朱由检.webp" alt="明思宗朱由检" class="emperor-img">
+	                 </div>
+	                 <div class="card-body">
+	                     <p class="emperor-desc">勤政图治，力图中兴，终难挽大厦之倾，煤山自缢，守大明最后气节。</p>
+	                     <p class="emperor-motto">“朕死无面目见祖宗于地下，自去冠冕，以发覆面”</p>
+	                 </div>
+	             </div>
+	         </div>
+	     </div>
+	 </section>
+<!-- 明朝标志性历史事件模块 -->
+<section class="event-section">
+	<div class="event-container">
+		<!-- 模块标题 -->
+		<div class="section-title">
+			<h3>大明纪事 · 风云百年</h3>
+			<span class="title-line"></span>
+		</div>
+		<!-- 时间轴主体 -->
+		<div class="timeline">
+			<!-- 时间轴中心线 -->
+			<div class="timeline-center-line"></div>
+			
+			<!-- 事件1：洪武开国（新增空链接） -->
+			<div class="timeline-item left">
+				<div class="event-card">
+					<div class="event-time">1368年</div>
+					<h4 class="event-title"><a href="hongwukaiguo.html" class="event-link">洪武开国</a></h4>
+					<p class="event-desc">朱元璋在应天（南京）称帝，国号大明，年号洪武，结束蒙元在中原的统治，建立统一的汉家王朝。</p>
+				</div>
+			</div>
+
+			<!-- 事件2：靖难之役（新增空链接） -->
+			<div class="timeline-item right">
+				<div class="event-card">
+					<div class="event-time">1399-1402年</div>
+					<h4 class="event-title"><a href="jingnan.html" class="event-link">靖难之役</a></h4>
+					<p class="event-desc">燕王朱棣以“清君侧”为名起兵，攻破南京，建文帝下落不明，朱棣登基，改元永乐。</p>
+				</div>
+			</div>
+
+			<!-- 事件3：迁都北京（新增空链接） -->
+			<div class="timeline-item left">
+				<div class="event-card">
+					<div class="event-time">1421年</div>
+					<h4 class="event-title"><a href="qiandubeijing.html" class="event-link">迁都北京</a></h4>
+					<p class="event-desc">明成祖朱棣正式迁都北京，以南京为留都，奠定“天子守国门”的政治格局。</p>
+				</div>
+			</div>
+
+			<!-- 事件4：郑和下西洋（新增空链接） -->
+			<div class="timeline-item right">
+				<div class="event-card">
+					<div class="event-time">1405-1433年</div>
+					<h4 class="event-title"><a href="zhenghexiaxiyang.html" class="event-link">郑和下西洋</a></h4>
+					<p class="event-desc">郑和率庞大船队七次下西洋，遍历亚非30余国，彰显大明国威，促进中外交流。</p>
+				</div>
+			</div>
+
+			<!-- 事件5：壬寅宫变（新增空链接） -->
+			<div class="timeline-item left">
+				<div class="event-card">
+					<div class="event-time">1542年</div>
+					<h4 class="event-title"><a href="renxubianfa.html" class="event-link">壬寅宫变</a></h4>
+					<p class="event-desc">嘉靖帝沉迷修道，宫女不堪迫害发动宫变，是中国历史上罕见的宫女起义事件。</p>
+				</div>
+			</div>
+
+			<!-- 事件6：甲申之变（新增空链接） -->
+			<div class="timeline-item right">
+				<div class="event-card">
+					<div class="event-time">1644年</div>
+					<h4 class="event-title"><a href="jiashenzhibian.html" class="event-link">甲申之变</a></h4>
+					<p class="event-desc">李自成率军攻破北京，崇祯帝煤山自缢，明朝灭亡，享国276年。</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- 明朝文化瑰宝模块 -->
+<section class="culture-section">
+	<div class="culture-container">
+		<!-- 模块标题 -->
+		<div class="section-title">
+			<h3>大明风华 · 文化瑰宝</h3>
+			<span class="title-line"></span>
+		</div>
+		<!-- 文化卡片列表（8个） -->
+		<div class="culture-card-list">
+			<!-- 1. 青花瓷器 -->
+			<div class="culture-card">
+				<div class="card-img">
+					<img src="img/明朝瓷砖.jpg" alt="明宣德青花缠枝莲纹瓶">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title"><a href="ciqi.html" class="culture-link">青花瓷器</a></h4>
+					<p class="card-desc">明朝瓷器巅峰之作，宣德、成化年间的青花发色浓艳，纹饰繁复，远销海外，成为中华瓷文化的象征。</p>
+				</div>
+			</div>
+			<!-- 2. 吴门画派 -->
+			<div class="culture-card">
+				<div class="card-img">
+					<img src="img/吴门画派.jpeg" alt="文徵明《兰亭集序》临摹卷">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title"><a href="wumen.html" class="culture-link">吴门画派</a></h4>
+					<p class="card-desc">以沈周、文徵明、唐寅、仇英为代表的吴门画派，笔墨秀润，意境清雅，奠定明代文人画的主流地位。</p>
+				</div>
+			</div>
+			<!-- 3. 明式建筑 -->
+			<div class="culture-card">
+				<div class="card-img">
+					<img src="img/明式建筑.jfif" alt="北京故宫太和殿">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title"><a href="mingshijianzhu.html" class="culture-link">明式建筑</a></h4>
+					<p class="card-desc">以故宫为核心的明式建筑，对称规整，气势恢宏，木构技艺登峰造极，是中式宫殿建筑的典范。</p>
+				</div>
+			</div>
+			<!-- 4. 永乐大典 -->
+			<div class="culture-card">
+				<div class="card-img">
+					<img src="img/永乐大典.webp" alt="永乐大典残卷">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title"><a href="yongle.html" class="culture-link">永乐大典</a></h4>
+					<p class="card-desc">明成祖命解缙主编的类书，辑录古今图书七八千种，是中国古代最大的百科全书，堪称旷世典籍。</p>
+				</div>
+			</div>
+			<!-- 5. 明式家具 【新增】 -->
+			<div class="culture-card">
+				<div class="card-img">
+					<img src="img/明黄花梨圈椅.png" alt="明黄花梨圈椅">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title"><a href="jiaju.html" class="culture-link">明式家具</a></h4>
+					<p class="card-desc">以黄花梨、紫檀为料，造型简约，结构精巧，线条流畅，被誉为“东方家具的巅峰”，影响后世数百年。</p>
+				</div>
+			</div>
+			<!-- 6. 戏曲传奇 【新增】 -->
+			<div class="culture-card">
+				<div class="card-img">
+					<img src="img/牡丹亭演出图.webp" alt="牡丹亭演出图">
+				</div>
+				<div class="card-content">
+					<h4 class="card-title"><a href="xiqu.html" class="culture-link">戏曲传奇</a></h4>
+					<p class="card-desc">汤显祖《牡丹亭》、洪昇《长生殿》传世，昆曲兴起，唱腔婉转，剧本雅致，开创中国戏曲的黄金时代。</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section> 
+<!-- 明朝名将轮播互动图鉴模块 -->
+<section class="general-section">
+	<div class="general-container">
+		<!-- 模块标题 -->
+		<div class="section-title">
+			<h3>大明名将 · 铁血卫疆</h3>
+			<span class="title-line"></span>
+		</div>
+
+		<!-- 轮播控制按钮 -->
+		<div class="carousel-btn-group">
+			<button class="carousel-btn prev-btn" id="prevBtn">
+				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path d="M15 19L8 12L15 5" stroke="#2a3840" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				</svg>
+			</button>
+			<button class="carousel-btn next-btn" id="nextBtn">
+				<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path d="M9 5L16 12L9 19" stroke="#2a3840" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+				</svg>
+			</button>
+		</div>
+
+		<!-- 名将头像轮播容器（小头像：独立链接） -->
+		<div class="general-carousel-wrap">
+			<div class="general-avatar-list" id="avatarList">
+				<!-- 第一组（1-5）- 小头像链接 -->
+				<div class="avatar-item active" data-id="general1">
+					<img src="img/徐达.webp" alt="徐达小头像"> <!-- 小头像链接1 -->
+					<p>徐达</p>
+				</div>
+				<div class="avatar-item" data-id="general2">
+					<img src="img/常遇春.webp" alt="常遇春小头像"> <!-- 小头像链接2 -->
+					<p>常遇春</p>
+				</div>
+				<div class="avatar-item" data-id="general3">
+					<img src="img/戚继光.webp" alt="戚继光小头像"> <!-- 小头像链接3 -->
+					<p>戚继光</p>
+				</div>
+				<div class="avatar-item" data-id="general4">
+					<img src="img/袁崇焕.webp" alt="袁崇焕小头像"> <!-- 小头像链接4 -->
+					<p>袁崇焕</p>
+				</div>
+				<div class="avatar-item" data-id="general5">
+					<img src="img/郑成功.webp" alt="郑成功小头像"> <!-- 小头像链接5 -->
+					<p>郑成功</p>
+				</div>
+				<!-- 第二组（6-10）- 小头像链接 -->
+				<div class="avatar-item" data-id="general6">
+					<img src="img/李文忠.webp" alt="李文忠小头像"> <!-- 小头像链接6 -->
+					<p>李文忠</p>
+				</div>
+				<div class="avatar-item" data-id="general7">
+					<img src="img/俞大猷.webp" alt="俞大猷小头像"> <!-- 小头像链接7 -->
+					<p>俞大猷</p>
+				</div>
+				<div class="avatar-item" data-id="general8">
+					<img src="img/李如松.webp" alt="李如松小头像"> <!-- 小头像链接8 -->
+					<p>李如松</p>
+				</div>
+				<div class="avatar-item" data-id="general9">
+					<img src="img/孙承宗.webp" alt="孙承宗小头像"> <!-- 小头像链接9 -->
+					<p>孙承宗</p>
+				</div>
+				<div class="avatar-item" data-id="general10">
+					<img src="img/秦良玉.webp" alt="秦良玉小头像"> <!-- 小头像链接10 -->
+					<p>秦良玉</p>
+				</div>
+				<!-- 第三组（11-15）- 小头像链接 -->
+				<div class="avatar-item" data-id="general11">
+					<img src="img/蓝玉.webp" alt="蓝玉小头像"> <!-- 小头像链接11 -->
+					<p>蓝玉</p>
+				</div>
+				<div class="avatar-item" data-id="general12">
+					<img src="img/于谦.webp" alt="于谦小头像"> <!-- 小头像链接12 -->
+					<p>于谦</p>
+				</div>
+				<div class="avatar-item" data-id="general13">
+					<img src="img/王守仁.webp" alt="王守仁小头像"> <!-- 小头像链接13 -->
+					<p>王守仁</p>
+				</div>
+				<div class="avatar-item" data-id="general14">
+					<img src="img/李成梁.webp" alt="李成梁小头像"> <!-- 小头像链接14 -->
+					<p>李成梁</p>
+				</div>
+				<div class="avatar-item" data-id="general15">
+					<img src="img/卢象升.webp" alt="卢象升小头像"> <!-- 小头像链接15 -->
+					<p>卢象升</p>
+				</div>
+				<!-- 第四组（16-20）- 小头像链接 -->
+				<div class="avatar-item" data-id="general16">
+					<img src="img/邓愈.webp" alt="邓愈小头像"> <!-- 小头像链接16 -->
+					<p>邓愈</p>
+				</div>
+				<div class="avatar-item" data-id="general17">
+					<img src="img/沐英.webp" alt="沐英小头像"> <!-- 小头像链接17 -->
+					<p>沐英</p>
+				</div>
+				<div class="avatar-item" data-id="general18">
+					<img src="img/胡宗宪.webp" alt="胡宗宪小头像"> <!-- 小头像链接18 -->
+					<p>胡宗宪</p>
+				</div>
+				<div class="avatar-item" data-id="general19">
+					<img src="img/熊廷弼.webp" alt="熊廷弼小头像"> <!-- 小头像链接19 -->
+					<p>熊廷弼</p>
+				</div>
+				<div class="avatar-item" data-id="general20">
+					<img src="img/史可法.webp" alt="史可法小头像"> <!-- 小头像链接20 -->
+					<p>史可法</p>
+				</div>
+			</div>
+		</div>
+
+		<!-- 名将详情展示区（大图：独立链接） -->
+		<div class="general-detail-wrap">
+			<!-- 第一组详情（1-5）- 详情大图链接 -->
+			<div class="general-detail" id="general1">
+				<div class="detail-img">
+					<img src="img/徐达.webp" alt="徐达详情大图"> <!-- 详情大图链接1 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="xuda.html">魏国公 · 徐达</a></h4>
+					<p class="detail-desc">明朝开国第一功臣，智勇双全，率军北伐攻破元大都，终结蒙元在中原的统治，戎马一生，被朱元璋誉为“万里长城”。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>北伐灭元、平定西北、筑边卫疆</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general2" style="display: none;">
+				<div class="detail-img">
+					<img src="img/常遇春.webp" alt="常遇春详情大图"> <!-- 详情大图链接2 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">鄂国公 · 常遇春</a></h4>
+					<p class="detail-desc">号称“常十万”，勇冠三军，自请为先锋，转战南北，攻克元大都、平定江南，一生从无败绩，是明初最骁勇的猛将。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>攻克元大都、平定江南、大破陈友谅</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general3" style="display: none;">
+				<div class="detail-img">
+					<img src="img/戚继光.webp" alt="戚继光详情大图"> <!-- 详情大图链接3 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">蓟州总兵 · 戚继光</a></h4>
+					<p class="detail-desc">创建戚家军，革新战法，扫平东南倭寇之患，后镇守北方蓟州，加固长城，多次击败蒙古部落，被誉为“抗倭英雄”。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>东南抗倭、镇守蓟州、著《纪效新书》</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general4" style="display: none;">
+				<div class="detail-img">
+					<img src="img/袁崇焕.webp" alt="袁崇焕详情大图"> <!-- 详情大图链接4 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">辽东督师 · 袁崇焕</a></h4>
+					<p class="detail-desc">镇守辽东，筑宁远城，取得宁远大捷、宁锦大捷，重创后金八旗，是明末辽东防线的核心，后遭冤杀，令人扼腕。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>宁远大捷、宁锦大捷、构筑关宁锦防线</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general5" style="display: none;">
+				<div class="detail-img">
+					<img src="img/郑成功.webp" alt="郑成功详情大图"> <!-- 详情大图链接5 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">延平王 · 郑成功</a></h4>
+					<p class="detail-desc">率军击败荷兰殖民者，收复台湾，成为民族英雄；同时坚持抗清，据守东南沿海，是明末清初最具传奇的名将。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>收复台湾、东南抗清、保卫华夏疆土</p>
+				</div>
+			</div>
+			<!-- 第二组详情（6-10）- 详情大图链接 -->
+			<div class="general-detail" id="general6" style="display: none;">
+				<div class="detail-img">
+					<img src="img/李文忠.webp" alt="李文忠详情大图"> <!-- 详情大图链接6 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">曹国公 · 李文忠</a></h4>
+					<p class="detail-desc">朱元璋外甥，明初开国名将，多次率军北伐北元，战功赫赫，封曹国公，兼领大都督府事，掌全国军事。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>北伐北元、平定江南、治理严整</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general7" style="display: none;">
+				<div class="detail-img">
+					<img src="img/俞大猷.webp" alt="俞大猷详情大图"> <!-- 详情大图链接7 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">镇平伯 · 俞大猷</a></h4>
+					<p class="detail-desc">与戚继光并称“俞龙戚虎”，毕生抗倭，创立“俞家军”，著《剑经》，战法严谨，为东南抗倭胜利立下汗马功劳。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>东南抗倭、平定安南、著述兵书</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general8" style="display: none;">
+				<div class="detail-img">
+					<img src="img/李如松.webp" alt="李如松详情大图"> <!-- 详情大图链接8 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">辽东总兵 · 李如松</a></h4>
+					<p class="detail-desc">万历三大征之朝鲜之役主帅，率军击败日本丰臣秀吉大军，收复平壤，捍卫中朝边境，威震东亚。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>万历援朝、平定宁夏叛乱、镇守辽东</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general9" style="display: none;">
+				<div class="detail-img">
+					<img src="img/孙承宗.webp" alt="孙承宗详情大图"> <!-- 详情大图链接9 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">东阁大学士 · 孙承宗</a></h4>
+					<p class="detail-desc">明末军事战略家，督师辽东，构筑关宁锦防线，培养袁崇焕等将领，是明末辽东防御体系的核心缔造者。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>构筑关宁锦防线、督师辽东、培养将才</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general10" style="display: none;">
+				<div class="detail-img">
+					<img src="img/秦良玉.webp" alt="秦良玉详情大图"> <!-- 详情大图链接10 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">忠贞侯 · 秦良玉</a></h4>
+					<p class="detail-desc">中国历史上唯一单独载入正史将相列传的女将军，率白杆兵平叛、抗清，战功卓著，被封忠贞侯。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>平定奢安之乱、勤王抗清、镇守四川</p>
+				</div>
+			</div>
+			<!-- 第三组详情（11-15）- 详情大图链接 -->
+			<div class="general-detail" id="general11" style="display: none;">
+				<div class="detail-img">
+					<img src="img/蓝玉.webp" alt="蓝玉详情大图"> <!-- 详情大图链接11 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">凉国公 · 蓝玉</a></h4>
+					<p class="detail-desc">明初开国名将，率师15万北征，取得捕鱼儿海大捷，彻底击溃北元残余势力，威震漠北，后因骄纵获罪。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>捕鱼儿海大捷、平定西南、北征蒙古</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general12" style="display: none;">
+				<div class="detail-img">
+					<img src="img/于谦.webp" alt="于谦详情大图"> <!-- 详情大图链接12 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">少保 · 于谦</a></h4>
+					<p class="detail-desc">“土木堡之变”后，力排众议坚守北京，组织北京保卫战击败瓦剌大军，挽救大明王朝于危亡之际，被誉为“救时宰相”。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>北京保卫战、整顿吏治、兴修水利</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general13" style="display: none;">
+				<div class="detail-img">
+					<img src="img/王守仁.webp" alt="王守仁详情大图"> <!-- 详情大图链接13 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">新建伯 · 王守仁</a></h4>
+					<p class="detail-desc">世称“阳明先生”，心学集大成者，率军平定宁王朱宸濠之乱，用兵如神，文治武功皆为一代宗师。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>平定宁王之乱、剿平赣南匪患、创立心学</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general14" style="display: none;">
+				<div class="detail-img">
+					<img src="img/李成梁.webp" alt="李成梁详情大图"> <!-- 详情大图链接14 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">辽东总兵 · 李成梁</a></h4>
+					<p class="detail-desc">镇守辽东三十年，多次击败女真、蒙古部落，拓疆千里，威震辽东，是明中后期辽东防线的核心支柱。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>镇守辽东、重创女真、拓土安边</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general15" style="display: none;">
+				<div class="detail-img">
+					<img src="img/卢象升.webp" alt="卢象升详情大图"> <!-- 详情大图链接15 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">兵部尚书 · 卢象升</a></h4>
+					<p class="detail-desc">明末抗清名将，号“卢阎王”，率军多次击败农民军和清军，巨鹿之战中孤军奋战，力战殉国，忠烈千秋。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>督师抗清、平定农民军、巨鹿殉国</p>
+				</div>
+			</div>
+			<!-- 第四组详情（16-20）- 详情大图链接 -->
+			<div class="general-detail" id="general16" style="display: none;">
+				<div class="detail-img">
+					<img src="img/邓愈.webp" alt="邓愈详情大图"> <!-- 详情大图链接16 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">卫国公 · 邓愈</a></h4>
+					<p class="detail-desc">明初开国名将，早年跟随朱元璋，平定江南、征讨吐蕃，镇守西北，战功卓著，封卫国公，追封宁河王。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>平定西南、征讨吐蕃、镇守西北</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general17" style="display: none;">
+				<div class="detail-img">
+					<img src="img/沐英.webp" alt="沐英详情大图"> <!-- 详情大图链接17 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">西平侯 · 沐英</a></h4>
+					<p class="detail-desc">朱元璋养子，明初开国名将，平定云南后世代镇守，安抚西南各族，发展生产，为云南稳定奠定百年基础。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>平定云南、世代镇守、安抚西南</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general18" style="display: none;">
+				<div class="detail-img">
+					<img src="img/胡宗宪.webp" alt="胡宗宪详情大图"> <!-- 详情大图链接18 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">兵部尚书 · 胡宗宪</a></h4>
+					<p class="detail-desc">浙直总督，统筹东南抗倭大局，重用戚继光、俞大猷等名将，制定抗倭战略，为平定倭患奠定关键基础。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>统筹抗倭、重用名将、平定浙直倭患</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general19" style="display: none;">
+				<div class="detail-img">
+					<img src="img/熊廷弼.webp" alt="熊廷弼详情大图"> <!-- 详情大图链接19 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">辽东经略 · 熊廷弼</a></h4>
+					<p class="detail-desc">明末辽东名将，三次经略辽东，整顿军务、构筑防线，多次击败后金进攻，是明末辽东防御的重要支柱。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>经略辽东、整顿军务、击败后金</p>
+				</div>
+			</div>
+			<div class="general-detail" id="general20" style="display: none;">
+				<div class="detail-img">
+					<img src="img/史可法.webp" alt="史可法详情大图"> <!-- 详情大图链接20 -->
+				</div>
+				<div class="detail-content">
+					<h4><a href="#">兵部尚书 · 史可法</a></h4>
+					<p class="detail-desc">南明督师，坚守扬州抗清，拒绝投降，城破后壮烈殉国，是明末忠臣的典范，史称“史阁部”。</p>
+					<p class="detail-achievement"><strong>核心功绩：</strong>坚守扬州、抗清殉国、忠烈千秋</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- 大明新政·改革措施模块 -->
+<section class="reform-section">
+    <div class="reform-container">
+        <!-- 模块标题（与名将模块样式一致） -->
+        <div class="section-title">
+            <h3>大明新政 · 改革措施</h3>
+            <span class="title-line"></span>
+        </div>
+
+        <!-- 极简内容区（无图片） -->
+        <div class="reform-content">
+            <div class="reform-grid">
+                <div class="reform-item">
+                    <h4>政治改革</h4>
+                    <p>废除丞相制、设立内阁、厂卫监察、考成法整饬吏治</p>
+                </div>
+                <div class="reform-item">
+                    <h4>经济改革</h4>
+                    <p>一条鞭法、摊丁入亩、兴修水利、推广经济作物种植</p>
+                </div>
+                <div class="reform-item">
+                    <h4>军事改革</h4>
+                    <p>卫所制改募兵制、戚继光练兵、火器装备普及、九边重镇建设</p>
+                </div>
+                <div class="reform-item">
+                    <h4>财税改革</h4>
+                    <p>统一赋税征收、白银货币化、盐铁专卖制度优化</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- 疆域版图模块 - 左图右文布局 -->
+<section class="territory-section">
+    <div class="section-container">
+        <!-- 模块标题（与首页样式一致） -->
+        <div class="section-title">
+            <h3>大明盛世 · 疆域版图</h3>
+            <span class="title-line"></span>
+        </div>
+
+        <!-- 左图右文核心容器 -->
+        <div class="territory-content">
+            <!-- 左侧：1459×1080px疆域图片 -->
+            <div class="territory-img-box">
+                <img src="img/疆域.webp" alt="大明疆域版图" class="territory-img">
+            </div>
+            
+            <!-- 右侧：疆域信息文字 -->
+            <div class="territory-info">
+                <ul class="territory-list">
+                    <li>鼎盛疆域：约 997 万平方公里（明成祖时期）</li>
+                    <li>核心区域：两京十三省（京师/南京，十三承宣布政使司）</li>
+                    <li>边疆管辖：奴儿干都司、乌斯藏都司、关西七卫、安南布政司</li>
+                    <li>海洋经略：郑和七下西洋，经略南海，设旧港宣慰司</li>
+                    <li>疆域特征：北抵蒙古，西至西域，南达安南，东及朝鲜半岛</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- 版权声明模块 -->
+<footer class="copyright-section">
+    <div class="copyright-container">
+        <div class="copyright-content">
+            <p class="copyright-text">© 2025 大明文化主题网站 版权所有</p>
+            <p class="copyright-desc">
+                本站内容仅作文化展示使用，不涉及商业盈利；相关历史资料参考《明史》《明实录》等正史文献，
+                图片素材均为示意，请勿擅自商用 | 网站备案号：粤ICP备XXXXXXX号
+            </p>
+            <p class="copyright-contact">联系方式：service@damingmall.com | 客服热线：400-XXXX-XXXX</p>
+        </div>
+    </div>
+</footer>
+		<script src="js/banner.js" async></script>
+		<script src="js/mingjiang.js" async></script>
+    </body>
+</html>
